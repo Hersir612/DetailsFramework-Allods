@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<UIAddon>
+	<Name>DFProbe</Name>
+	<Author>Hersir</Author>
+	<Version>0.1.0</Version>
+	<Desc>DetailsFramework-Allods Phase 0 in-game probe: materialise a panel/label/button through the SetPoint anchor resolver + backend; verify placement, click and hover on hardware.</Desc>
+	<AutoStart>true</AutoStart>
+	<Form href="Widgets/MainForm.(WidgetForm).xdb" />
+	<ScriptFileRefs>
+		<Item href="Scripts/Libs/DetailsFramework-Allods/fw.lua" />
+		<Item href="Scripts/Libs/DetailsFramework-Allods/anchor.lua" />
+		<Item href="Scripts/Libs/DetailsFramework-Allods/mixins.lua" />
+		<Item href="Scripts/Libs/DetailsFramework-Allods/backend_allods.lua" />
+		<Item href="Scripts/Libs/DetailsFramework-Allods/scrollbox.lua" />
+		<Item href="Scripts/Libs/DetailsFramework-Allods/widgets.lua" />
+		<Item href="Scripts/Probe.lua" />
+	</ScriptFileRefs>
+</UIAddon>

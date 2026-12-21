@@ -1,0 +1,6 @@
+# Which lint profile a path is under (tools/allods-lua/lint.sh).
+
+tests tests/
+
+# DFProbe runs in the client to measure the engine; it may call pcall.
+probe probe/

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Host panel: one hidden template child per backend frameType (TEMPLATES table).
+     The backend snapshots each via GetChildChecked + GetWidgetDesc and clones it.
+     PickChildrenOnly=true + full-bleed so it routes input to children without
+     trapping the game (the UniverseMeter/AceGUI host pattern). -->
+<WidgetPanel>
+	<Name>DFHost</Name>
+	<Priority>9000</Priority>
+	<Children>
+		<Item href="DFPanel.(WidgetPanel).xdb" />
+		<Item href="DFButton.(WidgetButton).xdb" />
+		<Item href="DFLabel.(WidgetTextView).xdb" />
+		<Item href="DFSliderBar.(WidgetDiscreteSlider).xdb" />
+		<Item href="DFEdit.(WidgetEditLine).xdb" />
+	</Children>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>0</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>true</PickChildrenOnly>
+</WidgetPanel>

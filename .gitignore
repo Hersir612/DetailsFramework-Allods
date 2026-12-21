@@ -1,0 +1,5 @@
+# Generated Lua copies for the probe. Commit the text formats for Forge.
+probe/DFProbe/Scripts/Libs/
+
+# transient (check.sh scratch)
+*.tmp

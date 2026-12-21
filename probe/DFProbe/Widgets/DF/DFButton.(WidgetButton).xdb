@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- frameType "button" template. Child "Caption" is the text slot (SLOTS.button.text).
+     EmptyScalingLayer BackLayer -> SetBackgroundColor makes it pickable. The reaction
+     strings df_click / df_hover MUST match Backend:RegisterReactions. -->
+<WidgetButton>
+	<Name>DFButton</Name>
+	<Priority>5</Priority>
+	<Children>
+		<Item href="DFCaption.(WidgetTextView).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>120</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>26</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Variants>
+		<Item>
+			<Reaction>df_click</Reaction>
+			<ReactionOnUp>true</ReactionOnUp>
+		</Item>
+	</Variants>
+	<reactionOnPointing>df_hover</reactionOnPointing>
+	<useDefaultSounds>true</useDefaultSounds>
+</WidgetButton>

@@ -1,0 +1,7 @@
+allods-lua-guidelines
+commit: cae15626888866b5a48aa3c412e9aab976c47ae9
+synced: 2026-11-22T09:55:29Z
+via: scripts/sync-into.sh
+
+Do not edit anything here: lint.sh checks this directory against
+MANIFEST.sha256. Change allods-lua-guidelines and sync again.

@@ -1,0 +1,2 @@
+- Add a Forge v2 package with six Lua modules, the DFProbe templates and their UTF-16LE text formats.
+- Include the GNU LGPL 2.1 license and credit the original framework. The runtime remains at revision 9.

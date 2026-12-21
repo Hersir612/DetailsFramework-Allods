@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The DiscreteSlider's drag thumb (referenced as sliderButton by DFSliderBar). -->
+<WidgetButton>
+	<Name>sliderButton</Name>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><Size>12</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Size>16</Size></Y>
+	</Placement>
+	<Variants>
+		<Item>
+			<StateNormal>
+				<LayerMain href="DFThumbTex.(WidgetLayerSimpleTexture).xdb" />
+			</StateNormal>
+		</Item>
+	</Variants>
+</WidgetButton>

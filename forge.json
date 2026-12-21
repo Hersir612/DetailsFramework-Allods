@@ -1,0 +1,39 @@
+{
+    "version": "v2",
+    "type": "Library",
+    "name": "DetailsFramework-Allods",
+    "execute": {
+        "unpack": [
+            "anchor.lua",
+            "backend_allods.lua",
+            "fw.lua",
+            "mixins.lua",
+            "scrollbox.lua",
+            "widgets.lua",
+            "probe/DFProbe/Widgets/DF/DFBtn.txt",
+            "probe/DFProbe/Widgets/DF/DFButton.(WidgetButton).xdb",
+            "probe/DFProbe/Widgets/DF/DFCaption.(WidgetTextView).xdb",
+            "probe/DFProbe/Widgets/DF/DFCursor1.(WidgetLayerSimpleTexture).xdb",
+            "probe/DFProbe/Widgets/DF/DFCursor2.(WidgetLayerSimpleTexture).xdb",
+            "probe/DFProbe/Widgets/DF/DFEdit.(WidgetEditLine).xdb",
+            "probe/DFProbe/Widgets/DF/DFHost.(WidgetPanel).xdb",
+            "probe/DFProbe/Widgets/DF/DFLabel.(WidgetTextView).xdb",
+            "probe/DFProbe/Widgets/DF/DFPanel.(WidgetPanel).xdb",
+            "probe/DFProbe/Widgets/DF/DFSelect.(WidgetLayerSimpleTexture).xdb",
+            "probe/DFProbe/Widgets/DF/DFSliderBar.(WidgetDiscreteSlider).xdb",
+            "probe/DFProbe/Widgets/DF/DFSliderThumb.(WidgetButton).xdb",
+            "probe/DFProbe/Widgets/DF/DFSliderTrack.(WidgetLayerSimpleTexture).xdb",
+            "probe/DFProbe/Widgets/DF/DFText.txt",
+            "probe/DFProbe/Widgets/DF/DFThumbTex.(WidgetLayerSimpleTexture).xdb",
+            "LICENSE"
+        ]
+    },
+    "ScriptFileRefs": {
+        "fw.lua": 59,
+        "anchor.lua": 58,
+        "mixins.lua": 57,
+        "backend_allods.lua": 56,
+        "scrollbox.lua": 55,
+        "widgets.lua": 54
+    }
+}

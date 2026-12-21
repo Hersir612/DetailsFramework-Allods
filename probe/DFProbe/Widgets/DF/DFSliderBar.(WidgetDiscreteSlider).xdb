@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Standalone DiscreteSlider template: cloned by the backend directly INTO the slider
+     wrapper's holder panel (a slider, like an editline, does not survive a panel clone).
+     stepsCount is re-set at compose; value<->pos is mapped in Lua. The thumb hit-map is
+     baked from the bar width at CLONE time, so the backend re-clones on width change. -->
+<WidgetDiscreteSlider>
+	<Name>Bar</Name>
+	<Priority>5</Priority>
+	<Children />
+	<BackLayer href="DFSliderTrack.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>2</Pos><HighPos>2</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Pos>0</Pos><HighPos>0</HighPos><Size>14</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<clipContent>false</clipContent>
+	<sliderButton href="DFSliderThumb.(WidgetButton).xdb" />
+	<moveArrangement>WIDGETS_ARRANGEMENT_L2R</moveArrangement>
+	<reactionChanged>df_slider</reactionChanged>
+	<stepsCount>100</stepsCount>
+</WidgetDiscreteSlider>
